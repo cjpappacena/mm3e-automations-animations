@@ -1,0 +1,25 @@
+{
+  "id": "mm3e-automations-animations",
+  "title": "MM3e Automations & Animations",
+  "description": "Combat and power automation, configurable animations, and optional HUD integration for Zakarik's Mutants & Masterminds 3e system.",
+  "version": "1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "mutants-and-masterminds-3e",
+        "type": "system"
+      }
+    ]
+  },
+  "styles": [
+    "animation.css"
+  ]
+}

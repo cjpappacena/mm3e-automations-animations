@@ -1,0 +1,57 @@
+.mm3e-animation-window .window-header .window-title {
+  flex: 1 1 auto; min-width: 0;
+}
+.mm3e-animation-window .window-header button[data-action="close"] {
+  flex: 0 0 auto !important; width: max-content !important; min-width: 0;
+  display: inline-flex; align-items: center; gap: 4px; align-self: center;
+  height: 23px; min-height: 0; padding: 0 6px; font-size: 12px; white-space: nowrap;
+}
+.mm3e-animation-window .window-header button[data-action="close"]::after {
+  content: "Close";
+}
+.mm3e-asset-layout {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.mm3e-asset-tree {height: min(52vh,420px);overflow:auto}
+.mm3e-asset-tree details {padding-inline-start:10px}
+.mm3e-asset-tree summary {cursor:pointer}
+.mm3e-asset-tree button {display:block;max-width:100%;overflow-wrap:anywhere;margin:2px 0;text-align:start}
+.mm3e-media {min-height:128px;background:#25252c;margin-top:8px;display:grid;place-items:center}
+.mm3e-media :is(video,img,canvas) {max-width:100%;max-height:240px}
+.mm3e-asset-layout [data-selection] {overflow-wrap:anywhere}
+.mm3e-picker-buttons {display:flex;gap:6px}
+.mm3e-animation-window [data-tint-controls] {
+  display: flex; flex-wrap: wrap; align-items: end; gap: 8px;
+}
+.mm3e-animation-window [data-tint-controls] input[type="color"] { width: 42px; }
+.mm3e-animation-window [data-tint-controls] input[type="text"] { width: 98px; }
+.mm3e-animation-window [data-tint-clear] { flex: 0 0 auto; width: auto; }
+
+.mm3e-selective-targets {
+  position: fixed;
+  z-index: 10000;
+  bottom: 92px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  color: white;
+  background: #20232a;
+  border: 1px solid #a2a6af;
+  border-radius: 5px;
+}
+.mm3e-selective-targets button { width: auto; white-space: nowrap; color: white; background: #38404d; }
+.mm3e-power-dialog .window-content { gap: 0.65rem; }
+.mm3e-power-dialog .dialog-content label {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-block: 0.45rem;
+}
+.mm3e-power-dialog .dialog-content input[type="number"],
+.mm3e-power-dialog .dialog-content select { flex: 1; }
+.mm3e-power-card .mm3e-power-result {
+  padding: 0.5rem;
+  border-top: 1px solid var(--color-border-light-tertiary, #777);
+  margin: 0;
+}
