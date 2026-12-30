@@ -21,6 +21,8 @@ The GM chooses a top-level **Power Macro Folder** in Module Settings. The module
 2. Open the power on the character sheet, click **Configure Animation**, choose the macro by name, and click **Continue**.
 3. Select the character's token and use the power or its linked Action from the sheet or the locked Token Action HUD.
 
+**Foundry v14:** You can run your own Script macros right away. To share one, have the GM open it in the Macros directory, review the script, and click **Approve Macro**.
+
 A linked Action defaults to **Use linked power**. Choose **Configure Animation** on a saved Action to override it. Selecting **Use linked power** again restores the power's animation.
 
 An unlinked Action such as Unarmed or Throw defaults to **No animation**. Choose **Configure Animation** to assign a Script directly. Use the supplied `attackId` and call `api.combat.runAttack` once. The callback receives the final `result.hit`. There is no linked `power` or power rank, so use an explicit asset path in place of `power.img`. No power range penalty applies.

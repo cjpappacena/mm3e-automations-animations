@@ -97,6 +97,8 @@ When the first active GM opens a world, the module reuses **MM3e Power Animation
 
 The dropdown groups executable Script macros by folder path. New configured animations and editable Script exports go into the selected root. Moving a macro or changing folders preserves its assignment. To list it again, move it into the selected folder or one of its subfolders.
 
+In Foundry v14, a GM must approve a player’s Script macro before anyone else can run it. This includes scripts created with **Save as Macro**.
+
 MM3e Automations & Animations provides an API for resolving game effects such as targeting, rolling attacks, and resolving resistance checks. Configured animations can be saved as editable macros and used as examples for writing more complex power animations.
 
 See [API-README.md](https://github.com/cjpappacena/mm3e-automations-animations/blob/main/API-README.md) for details.
