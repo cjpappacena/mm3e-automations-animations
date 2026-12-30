@@ -1,0 +1,31 @@
+  <section class="mm3cs-panel" data-action-visible="secondary">
+    <h2>Secondary Effect</h2>
+    <div class="mm3cs-item-fields">
+      <label>Effect <input name="secondary name" value="{{secondary.name}}" required></label>
+      <label>Resistance <select name="secondary resistance">
+        {{#each secondaryResistances}}<optgroup label="{{label}}">
+          {{#each options}}<option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+        </optgroup>{{/each}}
+      </select></label>
+      <label>DC <input name="secondary DC" type="number" min="0" step="1" value="{{secondary.dc}}" required></label>
+      <label>GM resolution notes <textarea name="secondary notes" rows="2">{{secondary.notes}}</textarea></label>
+    </div>
+  </section>
+
+  <section class="mm3cs-panel" data-action-visible="other">
+    <h2>Other Resistance</h2>
+    <div class="mm3cs-item-fields">
+      <label>Resistance <select name="other resistance">
+        {{#each other}}<optgroup label="{{label}}">
+          {{#each options}}<option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+        </optgroup>{{/each}}
+      </select></label>
+      <label>Base DC <input type="number" name="other base DC" value="{{attack.save.other.defense}}" min="0" step="1" required></label>
+    </div>
+    <details class="mm3cs-action-degrees">
+      <summary>Degrees of Failure (manual)</summary>
+      {{#each notes}}
+        <div class="mm3cs-item-fields"><label>Degree {{degree}} <textarea class="mm3cs-misc-note" name="notes {{degree}}" rows="2">{{text}}</textarea></label></div>
+      {{/each}}
+    </details>
+  </section>
