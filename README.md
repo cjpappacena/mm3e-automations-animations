@@ -122,6 +122,6 @@ The GM controls the first five settings for the game world. Each player can conf
 
 Green Ronin Publishing publishes *Mutants & Masterminds*. Zakarik maintains the Foundry game system. MM3e Automations & Animations is an independent project developed separately from Zakarik, the MM3e system team, Green Ronin Publishing, and Foundry Gaming.
 
-I designed the module’s features and used OpenAI Codex to generate much of the module code and help with debugging, documentation, and automated testing. I tested the earlier MM3e Extensions builds in Foundry as both GM and player. I maintain the module and welcome bug reports through GitHub Issues.
+I designed the module’s features and used OpenAI Codex to generate much of the module code and help with debugging, documentation, and automated testing. I also tested the module extensively myself as a player and GM. I maintain the module and welcome bug reports through GitHub Issues.
 
 The MIT License covers the contributors’ original code and documentation. Third-party content and trademarks remain subject to their owners’ rights. [MIT License](https://github.com/cjpappacena/mm3e-automations-animations/blob/main/LICENSE)
