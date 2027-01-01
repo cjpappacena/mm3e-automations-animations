@@ -1,4 +1,4 @@
-# Writing custom power macros with MM3e Automations & Animations
+# Writing Custom Power Macros Using The MM3e Automations & Animations API
 
 ## Introduction
 
@@ -6,14 +6,14 @@
 
 MM3e Automations & Animations provides an API which allows you to write your own macros for power animations. You can use the same functions that the module uses for configured power animations, along with Sequencer's own API, to create more complex or customized effects.
 
-This guide works through a few examples to show how you can create your own power animations as macros and attach them to your actor. For these examples, install and enable both modules below.
+This guide works through a few examples to show how you can create your own power animations as macros and attach them to your actor. In order to use these examples in your game world, make sure the following modules are installed and active in your world:
 
 - [Sequencer v4.3.3](https://foundryvtt.com/packages/sequencer)
 - [JB2A - Jules and Ben's Animated Assets - Free Content](https://foundryvtt.com/packages/JB2A_DnD5e)
 
-This guide assumes you're familiar with [Sequencer](https://fantasycomputer.works/FoundryVTT-Sequencer/) and focuses on how to use it with MM3e Automations & Animations 1.0. For a particular function, see the [API Reference](#api-reference).
+This guide assumes you're familiar with Sequencer and focuses on how to use it with MM3e Automations & Animations 1.0. For details on individual API functions, see [API Reference](#api-reference) below.
 
-### Assigning a macro
+### Assigning a Macro
 
 The GM chooses a top-level **Power Macro Folder** in Module Settings. The module creates **Power Animations** when needed or reuses the existing **MM3e Power Animations** folder. You can organize your scripts in subfolders. The dropdown groups executable Script macros by folder path.
 
@@ -29,7 +29,7 @@ An unlinked Action such as Unarmed or Throw defaults to **No animation**. Choose
 
 ### What the module passes to your macro
 
-Suppose you assign the Boomerang macro to a power and click the **Throw Boomerang** Action. The module looks up the power linked to that Action and runs its macro. The script can refer to `power.img` for the image on the power and `attackId` for the Action you clicked. You can give the same macro to another character without changing either value.
+Suppose you assign the Boomerang macro (Example 1 below) to a power and click the **Throw Boomerang** Action. The module looks up the power linked to that Action and runs its macro. The script can refer to `power.img` for the image on the power and `attackId` for the Action you clicked. You can assign the same macro to another power (even for a different actor) without changing either value - these variables will automatically retrieve the image and ID for the associated power.
 
 | Variable | Value in the Boomerang example |
 | --- | --- |
@@ -42,6 +42,7 @@ Suppose you assign the Boomerang macro to a power and click the **Throw Boomeran
 For a single target, call `api.combat.runAttack` once. For an Area attack, call `api.combat.runArea` once. In both cases, you supply a **callback**, a function that tells the module what to animate. For a single target, the callback receives the attack result. For an Area, it receives the template placement and the tokens in the Area.
 
 ## Examples
+These examples illustrate how to achieve different animation effects: a boomerang which rotates as it travels to the target and returns, a blast power which layers multiple animations, and a persistent energy shield which remains attached to the token.
 
 ### Example 1: Boomerang
 
