@@ -8,7 +8,7 @@ MM3e Automations & Animations provides additional gameplay features for the [MM3
 
 ## Requirements and Installation
 
-Version **1.0** targets Foundry VTT **13.351** and **14.371**.
+Version **1.0** has been tested on Foundry VTT versions **13.351** and **14.371**. It works as a standalone module but has been tested alongside the following modules:
 
 | System or Module | Version | Required |
 |---|---|---|
@@ -21,7 +21,7 @@ Version **1.0** targets Foundry VTT **13.351** and **14.371**.
 | [MM3e Character Sheets](https://github.com/cjpappacena/mm3e-character-sheets) | 1.2 | No |
 | Dice So Nice | — | No |
 
-All rules automation features are available without installing any additional modules.
+Rules implementation and automation works without any other modules installed. Power animations require Sequencer and a library of animation effects, and the module also integrates with Token Action HUD and Visual Active Effects
 
 ### Installation
 
